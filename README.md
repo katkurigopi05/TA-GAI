@@ -71,6 +71,7 @@ Solutions and templates for the course projects:
 
 *   [RN7945HW1TAGAI.py](./RN7945HW1TAGAI.py): Homework 1 containing preprocessing pipelines (spaCy/NLTK), Regex scraping, POS Analysis, TF-IDF Trend Analysis, POS tagging with Iterative Conditional Modes (ICM), and Naive Bayes name classification.
 *   [RN7945TAGAIHW2.py](./RN7945TAGAIHW2.py): Homework 2 covering text cleaning on Bitcointalk forum data, LDA Topic distribution/entropy computation, Resume embedding matching via Cosine Similarity, and training a neural text classifier from scratch with NumPy.
+*   [RN7945_TAGAI_HW3.py](./RN7945_TAGAI_HW3.py): Homework 3 covering Attention scaling math, PyTorch word-level Transformer decoder, website-session customer-behavior model using NADE, customer-support escalation NADE analysis, and Langevin-generation dynamics comparison.
 
 ### 6. Datasets & Miscellaneous
 
