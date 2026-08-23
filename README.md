@@ -122,3 +122,32 @@ The datasets used by the examples are committed alongside them
 
 The homework files (`RN7945*.py`) are the applied versions — each one chains
 several of the individual topics into a full pipeline.
+
+## Libraries & Methods
+
+Scanned every `.py` file (44 files, 8,594 lines) — this is the widest stack
+in any of these repos, which matches the repo's own scope across NLP,
+embeddings and generative models.
+
+**Classical NLP** — `nltk` (`word_tokenize`, `stopwords`, `PorterStemmer`,
+`sent_tokenize`, `pos_tag`, `ngrams`, `bigrams`, `NaiveBayesClassifier`,
+`SentimentIntensityAnalyzer`), `sklearn.feature_extraction.text
+.TfidfVectorizer` / `CountVectorizer`, `sklearn.metrics.pairwise
+.cosine_similarity`.
+
+**Topic modeling** — `gensim.corpora`, `LdaModel`, `CoherenceModel` — this is
+the library implementation the hand-rolled `LDA_implementation.py` is
+compared against.
+
+**Sentiment, three different tools** — `flair.models.TextClassifier`,
+`vaderSentiment.SentimentIntensityAnalyzer`, `nrclex.NRCLex`. Comparing three
+independent sentiment methods against each other, rather than picking one, is
+a deliberate choice worth noting.
+
+**Deep learning** — `tensorflow`/`keras` (`Embedding`, `Dense`, `Dropout`,
+`Sequential`, `Model` — both the Sequential and functional APIs are used) and
+`torch` for the PyTorch transformer implementation.
+
+**Generative models** — the `encoder` module (`AddNormalization`,
+`FeedForward`) backs the from-scratch transformer; separate scripts implement
+NADE, a VAE, a GAN and a normalizing flow, per the repository layout above.
