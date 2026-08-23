@@ -95,3 +95,30 @@ pip install -r requirements.txt
 ```
 
 *(Ensure you have Python 3.8+ and standard backends like TensorFlow or PyTorch installed).*
+
+## Running it
+
+Every file is standalone — there is no package to install and no entry point.
+Run whichever topic you want to look at:
+
+```bash
+pip install numpy pandas tensorflow torch scikit-learn nltk gensim matplotlib
+
+python "tfidf (1).py"
+python "LDA_implementation (1).py"
+python "transformer_implementation (1).py"
+python "gan_example (1).py"
+```
+
+Two things need a download before they run:
+
+- **GloVe vectors** — see `link_to_download_pretrained_glove_embedding (1).txt`.
+  The scripts expect a local path; edit it at the top of the file.
+- **NLTK corpora** — `python -c "import nltk; nltk.download('punkt')"` and
+  similar, depending on the script.
+
+The datasets used by the examples are committed alongside them
+(`bitcointalk (2).csv`, `spamvsham (1).csv`, `train_emoji (2).csv`).
+
+The homework files (`RN7945*.py`) are the applied versions — each one chains
+several of the individual topics into a full pipeline.
